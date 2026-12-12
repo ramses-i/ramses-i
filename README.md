@@ -8,8 +8,8 @@
   />
 </p>
 
-- 🔭 I’m currently working on **My Expense Watcher** 
-- 🌱 I’mcurrently learning **Web development** 
+- 🔭 I’m currently working on **La Ruta Rural** 
+- 🌱 I’m currently learning **IOS native development** 
 - 💬 Ask me about **native Android development with Kotlin** 
 - 🤔 I’m looking for help with **Unit Testing and UITesting** 
 - 😄 Pronouns: He/Him
