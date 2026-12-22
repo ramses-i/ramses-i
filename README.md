@@ -4,8 +4,10 @@ I’m a **software engineer based in Spain**. I’ve spent most of my career bui
 
 I like questioning my own assumptions, challenging what we build and exploring better ways to solve problems.
 
-**Mobile** · Kotlin · Android · Jetpack Compose<br>
-**Web** · TypeScript · Angular · Astro · Tailwind CSS
+**Mobile** · Kotlin · Android · Jetpack Compose · KMP<br>
+**Web** · TypeScript · Angular · Astro · Tailwind CSS<br>
+**Backend** · Supabase · PostgreSQL · Firebase<br>
+**Infrastructure** · Cloudflare · GitHub Actions · GitLab CI
 
 ---
 
