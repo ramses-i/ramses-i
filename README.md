@@ -1,6 +1,6 @@
 <img src="./assets/seda-relieve.png" width="100%" alt="">
 
-I’m a **software engineer based in Spain**. I’ve spent most of my career building Android apps in Kotlin. I also build web apps and lead engineering at a startup I’m co-founding.
+I’m a **software engineer based in Spain**. I’ve spent most of my career building Android apps in Kotlin. I also build web apps and experiment with AI agents.
 
 I like questioning my own assumptions, challenging what we build and exploring better ways to solve problems.
 
