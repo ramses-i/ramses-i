@@ -1,27 +1,25 @@
-<h1 align="center">Hi 👋, I'm Ramses A.</h1>
-<h3 align="center">A passionate Software Developer from Spain</h3>
+<img src="./assets/seda-relieve.png" width="100%" alt="">
 
-<p align="left">
-  <img
-    src="https://komarev.com/ghpvc/?username=ramses-i&label=Profile%20views&color=0e75b6&style=flat"
-    alt="ramses-i"
-  />
-</p>
+I’m a **software engineer based in Spain**. I’ve spent most of my career building Android apps in Kotlin. I also build web apps and lead engineering at a startup I’m co-founding.
 
-- 🔭 I’m currently working on **La Ruta Rural** 
-- 🌱 I’m currently learning **IOS native development** 
-- 💬 Ask me about **native Android development with Kotlin** 
-- 🤔 I’m looking for help with **Unit Testing and UITesting** 
-- 😄 Pronouns: He/Him
+I like questioning my own assumptions, challenging what we build and exploring better ways to solve problems.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/al-cor-ramses" target="_blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="al-cor-ramses"
-      height="30"
-      width="40"
-  /></a>
-</p>
+**Mobile** · Kotlin · Android · Jetpack Compose<br>
+**Web** · TypeScript · Angular · Astro · Tailwind CSS
+
+---
+
+<img src="./assets/wave.svg" width="72" align="left" alt="">
+
+<!-- wakatime:start -->
+
+**6,281 hours** logged since November 2019 with [WakaTime](https://wakatime.com/@ramsesi).<br>
+Most used last year · Kotlin, Markdown and TypeScript
+
+<!-- wakatime:end -->
+
+<br clear="left">
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/al-cor-ramses/) · [X](https://x.com/ramses_iac)
